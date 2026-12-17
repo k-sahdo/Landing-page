@@ -1,4 +1,4 @@
-# Kalil · Landing page
+# Landing page
 
 Landing page de um SaaS financeiro fictício para pequenos negócios: fluxo de caixa, cobranças automáticas e relatórios em um só lugar. Fiz este projeto para praticar a construção de uma página de marketing completa, do primeiro bloco ao rodapé, com foco em componentização, acessibilidade e animações que não atrapalham.
 
